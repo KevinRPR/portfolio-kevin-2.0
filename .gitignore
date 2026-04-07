@@ -1,0 +1,8 @@
+node_modules
+dist
+.firebase
+.firebaserc.local
+.env
+.env.local
+.DS_Store
+Thumbs.db
