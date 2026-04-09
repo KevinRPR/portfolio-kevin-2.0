@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#2a2a2c",
+                    "background": "#131315",
+                    "on-secondary": "#002387",
+                    "on-secondary-fixed": "#001355",
+                    "on-primary-fixed": "#002022",
+                    "surface-bright": "#39393b",
+                    "surface-container-low": "#1c1b1d",
+                    "primary-fixed": "#74f5ff",
+                    "inverse-surface": "#e5e1e4",
+                    "outline": "#849495",
+                    "on-surface": "#e5e1e4",
+                    "primary": "#e1fdff",
+                    "surface-variant": "#353437",
+                    "on-background": "#e5e1e4",
+                    "outline-variant": "#3a494b",
+                    "primary-container": "#00f2ff",
+                    "primary-fixed-dim": "#00dbe7",
+                    "secondary-fixed": "#dde1ff",
+                    "secondary-container": "#0044eb",
+                    "tertiary-fixed": "#ffe173",
+                    "on-error": "#690005",
+                    "secondary": "#b8c3ff",
+                    "error-container": "#93000a",
+                    "on-surface-variant": "#b9cacb",
+                    "surface-dim": "#131315",
+                    "on-error-container": "#ffdad6",
+                    "inverse-on-surface": "#313032",
+                    "on-tertiary": "#3b2f00",
+                    "inverse-primary": "#00696f",
+                    "on-primary-container": "#006a71",
+                    "tertiary-container": "#fed83a",
+                    "surface-container-highest": "#353437",
+                    "surface-container-lowest": "#0e0e10",
+                    "error": "#ffb4ab",
+                    "on-secondary-container": "#c6cfff",
+                    "secondary-fixed-dim": "#b8c3ff",
+                    "on-tertiary-fixed": "#221b00",
+                    "surface": "#131315",
+                    "surface-tint": "#00dbe7",
+                    "surface-container": "#201f21",
+                    "tertiary": "#fff6e4",
+                    "on-secondary-fixed-variant": "#0035bd",
+                    "on-tertiary-fixed-variant": "#554500",
+                    "on-primary": "#00363a",
+                    "tertiary-fixed-dim": "#e8c423",
+                    "on-primary-fixed-variant": "#004f54",
+                    "on-tertiary-container": "#725e00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-cyan {
+            box-shadow: 0 0 40px -5px rgba(0, 242, 255, 0.1);
+        }
+        .grid-pattern {
+            background-image: radial-gradient(circle, #3a494b 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-neutral-950/60 backdrop-blur-xl border-b border-white/10 flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-xl font-bold tracking-tighter text-neutral-100">ARCHITECT_CORE</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.1em] text-xs font-bold text-cyan-400 border-b-2 border-cyan-400 pb-1" href="#">Solutions</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.1em] text-xs font-bold text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Expertise</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.1em] text-xs font-bold text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Studies</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.1em] text-xs font-bold text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container font-label uppercase tracking-[0.1em] text-xs font-bold px-6 py-2 rounded hover:scale-95 transition-all duration-200">
+            Hire Architect
+        </button>
+</header>
+<main class="relative pt-16">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col items-start justify-center px-8 md:px-24 overflow-hidden grid-pattern">
+<div class="absolute top-1/4 right-0 w-[600px] h-[600px] bg-secondary-container/10 rounded-full blur-[120px] -z-10"></div>
+<div class="absolute bottom-1/4 -left-20 w-[400px] h-[400px] bg-primary-container/5 rounded-full blur-[100px] -z-10"></div>
+<div class="max-w-4xl space-y-8">
+<span class="font-label text-primary-container uppercase tracking-[0.2em] text-sm font-bold block">Systems Engineering v4.2</span>
+<h1 class="font-headline text-5xl md:text-8xl font-bold text-on-surface leading-[1.1] tracking-tight">
+                    Building <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container to-secondary-container">Resilient</span> Systems. Engineering Scalable Solutions.
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-2xl font-light leading-relaxed">
+                    Architecting high-performance backends and seamless frontends with a focus on fault-tolerance, security, and extreme scalability.
+                </p>
+<div class="flex items-center gap-6 pt-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 font-label font-bold uppercase tracking-widest text-sm hover:shadow-[0_0_30px_rgba(0,242,255,0.3)] transition-all">
+                        View Stack
+                    </button>
+<button class="border border-outline-variant text-on-surface px-8 py-4 font-label font-bold uppercase tracking-widest text-sm hover:bg-surface-container-high transition-all">
+                        The Lab
+                    </button>
+</div>
+</div>
+<!-- Technical Metadata Overlay -->
+<div class="absolute bottom-12 right-12 hidden lg:block text-right">
+<div class="font-label text-[10px] text-outline tracking-widest uppercase mb-2">Current Environment</div>
+<div class="font-label text-xs text-primary-container tracking-tighter">AWS_US_EAST_1 // K8S_CLUSTER_PROD</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-surface-container-low py-24 px-8 md:px-24">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-secondary-container/20 to-primary-container/20 blur-2xl group-hover:blur-3xl transition-all opacity-50"></div>
+<div class="relative aspect-square overflow-hidden rounded-lg bg-surface-container-high grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Professional portrait of a male systems architect in a dark studio setting with subtle blue backlighting" class="w-full h-full object-cover" data-alt="professional portrait of a male systems architect in a dark studio setting with subtle blue backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjgzhvaX_4GQx1XmuMfUkqsHQVT_11p82ZVGL6I0RwFtPFGorDpGDl4ptleWdu_dYdBSu90LwWh_6JG556jgnPbbhzlLhnubyejyeJaEwZrSAt7lRdU6iKdeJ0gR-sxKMj8Qyv0li6uYzleqsyJbj9qi-Fpe5O_Iwbr8xBljjlF5bdMZS5y8yOETiYT689SJ2-C-dnWaihnfUDBDvKUdvPTQgDGRgzUqng_VoLP8MZQiJNr_jn_fE4OuJ7aN_vcgBAgncOVUTviRI"/>
+</div>
+<div class="absolute -bottom-6 -right-6 p-6 bg-surface-container-highest border-l-4 border-primary-container">
+<span class="block font-headline text-3xl font-bold">12+</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-outline">Years Engineering</span>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="font-label text-primary-container uppercase tracking-widest text-sm font-bold">The Philosophy</h2>
+<h3 class="font-headline text-4xl font-bold leading-tight">Code is temporary, Architecture is permanent.</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                        I specialize in bridging the gap between complex infrastructure and intuitive user experiences. My approach treats every project as a living organism—designed to adapt, survive failures, and grow with user demand. 
+                    </p>
+<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="p-4 bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-primary-container mb-2" data-icon="terminal">terminal</span>
+<h4 class="font-label text-xs font-bold uppercase tracking-wider mb-1">Automation First</h4>
+<p class="text-on-surface-variant text-xs">If it's repeatable, it's scriptable.</p>
+</div>
+<div class="p-4 bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-primary-container mb-2" data-icon="security">security</span>
+<h4 class="font-label text-xs font-bold uppercase tracking-wider mb-1">Security-by-Design</h4>
+<p class="text-on-surface-variant text-xs">Trust nothing, verify everything.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Stack Section: Bento Grid -->
+<section class="py-32 px-8 md:px-24 max-w-7xl mx-auto">
+<h2 class="font-label text-primary-container uppercase tracking-[0.2em] text-sm font-bold text-center mb-16">Technical Infrastructure</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[600px]">
+<!-- Backend Mastery -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 flex flex-col justify-between group hover:border-primary-container/30 transition-all">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6" data-icon="database">database</span>
+<h3 class="font-headline text-3xl font-bold mb-4">Backend Mastery</h3>
+<p class="text-on-surface-variant mb-8">Architecting low-latency microservices with focus on concurrency and type safety.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-high text-primary-container text-[10px] font-bold font-label uppercase rounded">Rust</span>
+<span class="px-3 py-1 bg-surface-container-high text-primary-container text-[10px] font-bold font-label uppercase rounded">GoLang</span>
+<span class="px-3 py-1 bg-surface-container-high text-primary-container text-[10px] font-bold font-label uppercase rounded">PostgreSQL</span>
+<span class="px-3 py-1 bg-surface-container-high text-primary-container text-[10px] font-bold font-label uppercase rounded">gRPC</span>
+</div>
+</div>
+<!-- Cloud Ops -->
+<div class="md:col-span-2 bg-secondary-container/10 p-8 rounded-xl border border-secondary-container/20 flex items-center gap-8 group hover:bg-secondary-container/20 transition-all">
+<div class="flex-1">
+<h3 class="font-headline text-xl font-bold mb-2">Cloud Infrastructure</h3>
+<p class="text-on-surface-variant text-sm">Terraform, Kubernetes, and Serverless orchestration.</p>
+</div>
+<span class="material-symbols-outlined text-4xl text-secondary-fixed" data-icon="cloud_done">cloud_done</span>
+</div>
+<!-- Frontend Mastery -->
+<div class="md:col-span-1 bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 group hover:border-primary-container/30 transition-all">
+<span class="material-symbols-outlined text-2xl text-primary-container mb-4" data-icon="layers">layers</span>
+<h3 class="font-headline text-lg font-bold mb-1">Frontend</h3>
+<p class="text-on-surface-variant text-xs mb-4">React/Next.js systems.</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[95%]"></div>
+</div>
+</div>
+<!-- Security -->
+<div class="md:col-span-1 bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 group hover:border-primary-container/30 transition-all">
+<span class="material-symbols-outlined text-2xl text-secondary-fixed mb-4" data-icon="shield_lock">shield_lock</span>
+<h3 class="font-headline text-lg font-bold mb-1">Security</h3>
+<p class="text-on-surface-variant text-xs">AuthN/AuthZ expert.</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[88%]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects: Deployed Assets -->
+<section class="py-32 px-8 md:px-24 bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<h2 class="font-label text-primary-container uppercase tracking-[0.2em] text-sm font-bold mb-4">Project Registry</h2>
+<h3 class="font-headline text-5xl font-bold">Deployed Assets</h3>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 text-outline text-xs font-label uppercase">
+<span class="w-2 h-2 rounded-full bg-green-500"></span> Live Status
+                    </div>
+<div class="flex items-center gap-2 text-outline text-xs font-label uppercase">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> Technical Depth
+                    </div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Project 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high border border-outline-variant/20">
+<img alt="Abstract data visualization of a financial trading engine with high-speed lines and glowing nodes" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="abstract data visualization of a financial trading engine with high-speed lines and glowing nodes representing transaction flow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3xcjMYjV-ohyB6dBNn4F15gN75W9-djdvKzmOfWo9XvmHG0Gzzh_ksgkzedXdQznU3lASx6LqX8AFZeWh4oeEETjEApGkVNXi9p0GvBfU2qCJx4Ye2oICfuUTizrfVpLImrFx0MzxmurWPfoqiWOaCl_iuEjrr5732L4OEOAnDUg_o81SDQakClgFoPUAcvmMBZB7RWaYQTEuDLgFwOBAfP3PLsIhCBp1enmIswCLYF49UlW57a1xwNFCVtJgJCa1HmJgd7OSoJc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent opacity-60"></div>
+<div class="absolute top-4 right-4 bg-primary-container/90 text-on-primary-container px-3 py-1 text-[10px] font-bold font-label uppercase rounded">Case Study</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline text-2xl font-bold group-hover:text-primary-container transition-colors">Financial Trading Engine</h4>
+<p class="text-on-surface-variant mt-2 text-sm max-w-md">High-frequency order matching engine built in Rust, processing 50k transactions/sec with sub-millisecond latency.</p>
+</div>
+<span class="material-symbols-outlined text-primary-container opacity-0 group-hover:opacity-100 transition-all translate-x-[-20px] group-hover:translate-x-0" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high border border-outline-variant/20">
+<img alt="Network mesh visualization showing globally distributed nodes connected by electric blue light paths" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="network mesh visualization showing globally distributed nodes connected by electric blue light paths on a dark digital background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADoYRvMr1EfRa0j2PxNiySJnSvoRhx61ItUVdVFMVKQ-rGdmhteNNP7dG1Qb1UH7Ja-4MTBcWD4erLlbarMWYzUEHQ1srzFPOYKHVDYMO03Ix9LtsdT7z6k1LuYmcvr8N9SbK8mxes7XISwYCVEJYDqSfb_fCFvjuLW_0pc2LBd921YWXE0-ZSi8zkqb67FuacEYPGFSeRWxodT3--sOlZCZr10cogN9F2brM6LmutkP8TV-Mq3JXnjWIksnpX1jRzCsFm57edac4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent opacity-60"></div>
+<div class="absolute top-4 right-4 bg-secondary-container/90 text-on-secondary-container px-3 py-1 text-[10px] font-bold font-label uppercase rounded">Live Deploy</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline text-2xl font-bold group-hover:text-primary-container transition-colors">Global Identity Mesh</h4>
+<p class="text-on-surface-variant mt-2 text-sm max-w-md">Decentralized authentication layer using distributed ledger technology for enterprise-grade security.</p>
+</div>
+<span class="material-symbols-outlined text-primary-container opacity-0 group-hover:opacity-100 transition-all translate-x-[-20px] group-hover:translate-x-0" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Lab Area -->
+<section class="py-32 px-8 md:px-24 relative overflow-hidden">
+<div class="absolute inset-0 grid-pattern opacity-20"></div>
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+<span class="font-label text-secondary-fixed uppercase tracking-widest text-xs font-bold mb-4">Experimental</span>
+<h3 class="font-headline text-4xl font-bold mb-8">The Visual Playground</h3>
+<div class="w-full h-[500px] bg-surface-container-lowest border border-outline-variant/20 rounded-2xl relative flex items-center justify-center glow-cyan overflow-hidden">
+<!-- Placeholder for node graphic -->
+<div class="absolute inset-0 flex items-center justify-center opacity-40 pointer-events-none">
+<img alt="Complex schematic drawing of an engine or technical system in electric blue lines on a dark background" class="w-full h-full object-contain" data-alt="complex schematic architectural drawing of a system node network in neon cyan and blue lines on a dark void background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuaPGQwjqPeLk9qqzWeBgGBsZFVoR26QQoehkQEpS57krHdIPscWxkSbM-q97zGai1EGUSAemkSYFB2yW5npBxiywS0tj8ByZNmgiAcgcGvr2OR1RhenTey5CGZ002XPuX1WK3sm2yY6OBRqbT3aVr9PJy80WnPyWjqsaqLpKD0nxj9-M5c7O6V3dpXAYA2_AQKWdhCh1v1KeQKfuGsvE-3F7qZHzds8X5u7Pd5gWdJuk2XWS2-SyWVbvSjkMZn1J07530HqXeLmw"/>
+</div>
+<div class="z-10 bg-surface-container-high/80 backdrop-blur-md p-8 rounded-lg border border-primary-container/20 max-w-md">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="hub">hub</span>
+<span class="font-label text-xs uppercase tracking-widest">Active Simulation</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6">Interactive system modeling and real-time data flow visualization. Click to initialize the node cluster and observe packet traversal across regional subnets.</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container font-label font-bold uppercase text-[10px] tracking-widest">Execute Script</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Timeline -->
+<section class="py-32 px-8 md:px-24 bg-surface">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-label text-primary-container uppercase tracking-widest text-sm font-bold mb-16">Career Evolution</h2>
+<div class="space-y-16">
+<!-- Event 1 -->
+<div class="relative pl-12 border-l border-outline-variant/30 pb-4">
+<div class="absolute left-[-5px] top-0 w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_rgba(0,242,255,0.8)]"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+<h4 class="font-headline text-xl font-bold">Principal Systems Architect</h4>
+<span class="font-label text-xs text-outline uppercase tracking-widest">2021 — PRESENT</span>
+</div>
+<p class="text-primary-container text-sm font-label uppercase tracking-wider mb-4">TechFlow Solutions</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Leading the migration of legacy monolithic architectures to event-driven cloud-native microservices. Managed a team of 15 senior engineers across US and EU timezones.</p>
+</div>
+<!-- Event 2 -->
+<div class="relative pl-12 border-l border-outline-variant/30 pb-4">
+<div class="absolute left-[-5px] top-0 w-2 h-2 rounded-full bg-secondary-container"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+<h4 class="font-headline text-xl font-bold">Senior Full-Stack Engineer</h4>
+<span class="font-label text-xs text-outline uppercase tracking-widest">2018 — 2021</span>
+</div>
+<p class="text-secondary-fixed text-sm font-label uppercase tracking-wider mb-4">Nexus Core Inc.</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Pioneered the development of their flagship SaaS platform using Next.js and GoLang. Reduced infrastructure costs by 40% through targeted serverless optimizations.</p>
+</div>
+<!-- Event 3 -->
+<div class="relative pl-12 border-l border-outline-variant/30">
+<div class="absolute left-[-5px] top-0 w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+<h4 class="font-headline text-xl font-bold">Software Engineer</h4>
+<span class="font-label text-xs text-outline uppercase tracking-widest">2015 — 2018</span>
+</div>
+<p class="text-outline text-sm font-label uppercase tracking-wider mb-4">Static Systems</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Early contributor to open-source distributed database drivers. Developed internal tooling for CI/CD automation and quality assurance testing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Form -->
+<section class="py-32 px-8 md:px-24 bg-surface-container-low border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20">
+<div class="space-y-8">
+<h2 class="font-headline text-5xl font-bold">Initialize Consultation</h2>
+<p class="text-on-surface-variant text-lg">Looking to scale your infrastructure or build a mission-critical application? Let's discuss your technical roadmap.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="encrypted">encrypted</span>
+<span class="font-label text-xs uppercase tracking-widest text-outline">E2E Encrypted Channel</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="mail">mail</span>
+<span class="text-on-surface">comms@architect.core</span>
+</div>
+</div>
+</div>
+<form class="space-y-6 bg-surface-container-highest p-10 rounded-2xl border border-outline-variant/20 shadow-2xl">
+<div class="space-y-2">
+<label class="font-label text-[10px] font-bold uppercase tracking-widest text-outline">Client Identity</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface placeholder:text-outline/50 transition-all" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] font-bold uppercase tracking-widest text-outline">Digital Coordinate</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface placeholder:text-outline/50 transition-all" placeholder="Email Address" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] font-bold uppercase tracking-widest text-outline">Project Scope</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface placeholder:text-outline/50 transition-all" placeholder="Briefly describe your systems requirement..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary-container text-on-primary-container font-label font-bold uppercase tracking-widest text-sm hover:shadow-[0_0_40px_rgba(0,242,255,0.3)] transition-all">
+                        Establish Connection
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 px-8 bg-neutral-950 border-t border-neutral-900 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-cyan-400 font-black">SYSTEMS ARCHITECT</div>
+<div class="flex gap-8">
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.05em] text-[10px] text-neutral-600 hover:text-cyan-300 transition-colors" href="#">Git</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.05em] text-[10px] text-neutral-600 hover:text-cyan-300 transition-colors" href="#">Terminal</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.05em] text-[10px] text-neutral-600 hover:text-cyan-300 transition-colors" href="#">Specs</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-[0.05em] text-[10px] text-neutral-600 hover:text-cyan-300 transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-['Space_Grotesk'] uppercase tracking-[0.05em] text-[10px] text-neutral-600">
+            © 2024 SYSTEMS ARCHITECT / ENCRYPTED
+        </div>
+</footer>
+</body></html>
