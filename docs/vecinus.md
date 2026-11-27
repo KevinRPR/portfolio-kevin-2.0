@@ -1,8 +1,8 @@
-# Vecinus mobile
+# Vecinus
 
-Vecinus is a Flutter application I am developing for condominium residents. It brings property balances, payment reporting, receipts and community notifications into a mobile interface.
+Vecinus is a condominium management platform I am developing with mobile, resident self-service and administrative interfaces. It connects property balances, payment reporting, receipts and community notifications.
 
-The mobile client lives in `KevinRPR/vecinus-v1`, currently a private repository. It includes Android and iOS projects and communicates with a separate PHP backend.
+The private repository `KevinRPR/vecinus-v1` groups the Flutter app, PHP API, public website, resident portal and administrative system. The mobile application and web applications remain separate runtimes, with the source organized as one monorepo.
 
 ## Interface
 
@@ -10,11 +10,23 @@ The mobile client lives in `KevinRPR/vecinus-v1`, currently a private repository
 
 Rendered from the Flutter application widgets in a test environment, without resident account data.
 
+## Repository structure
+
+| Component | Source |
+| --- | --- |
+| Flutter app | `apps/mobile` |
+| Resident API | `server/public/movil` |
+| Public website | `server/public/intra` |
+| Resident portal | `server/public/vecinus` |
+| Administration | `server/public/sys` |
+
+The web directories retain their relative paths because the portal and administration share PHP helpers. The repository also contains a schema-only PostgreSQL snapshot, with no resident rows or ready-to-use accounts.
+
 ## Resident workflow
 
 A resident signs in, reviews charges across their properties, reports a payment with its receipt and follows the report's status. The report is a request for administrative review; sending it does not mean that the payment is approved.
 
-## What I focused on
+## Implementation decisions
 
 ### Payment reporting with interrupted connectivity
 
@@ -33,18 +45,20 @@ Firebase Messaging supports device registration and incoming push notifications 
 ## Architecture
 
 ```mermaid
-flowchart TD
-    UI[Flutter resident screens] --> API[HTTP API service]
-    UI --> Auth[Session and token services]
-    UI --> Queue[Payment report queue]
-    Queue --> Storage[Secure storage]
-    Queue --> API
-    API --> Backend[External PHP backend]
-    Push[Push service] --> Firebase[Firebase Messaging]
-    Push --> API
+flowchart LR
+    Mobile[Flutter app] --> API[PHP resident API]
+    API --> DB[(PostgreSQL)]
+    Portal[Resident portal] --> Shared[Shared PHP helpers]
+    Admin[Administration] --> Shared
+    Shared --> DB
+    Website[Public website] --> Leads[Private enquiry storage]
+    Mobile --> Push[Firebase Messaging]
 ```
 
-## Verification
+## Shared backend and verification
+
+The API, resident portal and administration use PostgreSQL. Source configuration is separated from deployment credentials, uploaded evidence, logs and enquiry data.
+
 
 The repository contains unit and widget tests for sessions, refresh, payment helpers, report forms and payment details. A shared journey harness supplies synthetic responses for login → payments → report → history, with both a widget runner and an integration-test entry point.
 
@@ -52,14 +66,14 @@ Those tests exercise the mobile interactions without a production account. Real 
 
 ## Stack
 
-Flutter · Dart · HTTP · flutter_secure_storage · local_auth · Firebase Messaging · Firebase Analytics · Sentry
+Flutter · Dart · PHP · PostgreSQL · HTTP · secure storage · Firebase Messaging · Firebase Analytics · Sentry
 
 ## Current scope
 
-The product is in development. The native projects still need release identity, signing and device validation before store distribution. The PHP API is deployed separately from this mobile codebase.
+The product is in development. The native projects still need release identity, signing and device validation before store distribution. The source is consolidated without automatically deploying changes to the hosted applications. Web workflow validation and store distribution remain separate release work.
 
 [Kevin Palencia](https://github.com/KevinRPR) · [Portfolio source](../README.md)
 
 ## En español
 
-Vecinus permite consultar deudas, reportar pagos y seguir avisos del condominio desde Flutter. El trabajo técnico incluye sesiones persistentes, acceso rápido, reportes con reintentos y pruebas del recorrido principal con datos sintéticos.
+Vecinus reúne la app Flutter, la API, la página pública, el portal de residentes y el panel administrativo. Incluye sesiones persistentes, reportes con reintentos y pruebas del recorrido móvil con datos sintéticos. El código y el esquema están versionados; los datos reales y las credenciales quedan fuera.

@@ -26,8 +26,8 @@ export const projects = [
   {
     title: 'Vecinus',
     description:
-      'App Flutter para residentes: consulta de deudas, reportes de pago con comprobantes, cola de reintentos y notificaciones. Consume un backend PHP independiente.',
-    tags: ['Flutter', 'Dart', 'Firebase', 'API PHP'],
+      'Plataforma de condominios con app Flutter, API PHP, portal de residentes, página pública y administración. Código organizado en un monorepo con PostgreSQL.',
+    tags: ['Flutter', 'Dart', 'PHP', 'PostgreSQL'],
     source: 'https://github.com/KevinRPR/portfolio-kevin-2.0/blob/main/docs/vecinus.md',
     sourceLabel: 'Ver caso de estudio'
   },
