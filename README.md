@@ -8,7 +8,7 @@ Personal portfolio built with React and Vite, with project data separated from t
 
 [Sumeki](docs/sumeki.md) is my Laravel and PostgreSQL business management project. The case study explains the workflows and the decisions behind stock, payments and company isolation.
 
-[Vecinus](docs/vecinus.md) combines a Flutter app, PHP API, public website, resident portal and administration in one source repository.
+[Vecinus](https://github.com/KevinRPR/vecinus-showcase) is a commercial condominium management product with Flutter, PHP, PostgreSQL and WhatsApp workflows. Its public showcase includes product media and an engineering case study; application source remains private.
 
 ## What is in the repository
 
