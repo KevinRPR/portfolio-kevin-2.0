@@ -26,8 +26,10 @@ export const projects = [
   {
     title: 'Vecinus',
     description:
-      'Aplicación de gestión de condominios en desarrollo, con interfaces en Flutter y web.',
-    tags: ['Flutter', 'Web', 'Condominios']
+      'App Flutter para residentes: consulta de deudas, reportes de pago con comprobantes, cola de reintentos y notificaciones. Consume un backend PHP independiente.',
+    tags: ['Flutter', 'Dart', 'Firebase', 'API PHP'],
+    source: 'https://github.com/KevinRPR/portfolio-kevin-2.0/blob/main/docs/vecinus.md',
+    sourceLabel: 'Ver caso de estudio'
   },
   {
     title: 'Plotwist',
