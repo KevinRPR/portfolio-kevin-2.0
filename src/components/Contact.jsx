@@ -14,20 +14,20 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
         >
           <p className="eyebrow">Contacto</p>
-          <h2>Deja aquí tus datos reales y convierte esta base en tu portafolio final.</h2>
+          <h2>¿Tienes un proyecto o una oportunidad de trabajo?</h2>
           <div className="contact-links">
-            <a href={`mailto:${profile.email}`}>
+            {profile.email && <a href={`mailto:${profile.email}`}>
               <FaEnvelope />
               <span>{profile.email}</span>
-            </a>
+            </a>}
             <a href={profile.github} target="_blank" rel="noreferrer">
               <FaGithub />
               <span>GitHub</span>
             </a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+            {profile.linkedin && <a href={profile.linkedin} target="_blank" rel="noreferrer">
               <FaLinkedin />
               <span>LinkedIn</span>
-            </a>
+            </a>}
           </div>
         </motion.div>
       </div>

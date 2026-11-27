@@ -1,53 +1,46 @@
 export const profile = {
   name: 'Kevin Palencia',
-  title: 'Ingeniero de Sistemas · Desarrollador Full Stack · Consultor Tecnológico',
+  title: 'Kevin Palencia · Desarrollador Full Stack',
   summary:
-    'Desarrollo soluciones reales para empresas: plataformas web, sistemas administrativos, automatización, bases de datos y arquitectura de software.',
+    'Desarrollo aplicaciones web con Laravel, PostgreSQL y React. Trabajo en Sumeki, un sistema de gestión comercial, y en Vecinus, una aplicación para condominios.',
   location: 'Venezuela',
-  email: 'tu-correo@ejemplo.com',
-  phone: '+58 000 0000000',
-  github: 'https://github.com/tuusuario',
-  linkedin: 'https://linkedin.com/in/tuusuario'
+  email: '',
+  github: 'https://github.com/KevinRPR',
+  linkedin: ''
 };
 
 export const skills = [
-  'PHP',
-  'PostgreSQL',
-  'Laravel',
-  'React',
-  'JavaScript',
-  'Firebase',
-  'Linux',
-  'WordPress',
-  'Arquitectura de Software',
-  'Automatización'
+  'PHP', 'PostgreSQL', 'Laravel', 'Filament', 'Livewire',
+  'React', 'JavaScript', 'Flutter', 'Firebase', 'Linux'
 ];
 
 export const projects = [
   {
-    title: 'Sistema de gestión de condominios',
+    title: 'Sumeki',
     description:
-      'Plataforma para administración, cuentas por cobrar, pagos, presupuestos y control operativo.',
-    tags: ['PHP', 'PostgreSQL', 'DataTables']
+      'Sistema de gestión comercial en desarrollo: ventas y punto de venta, inventario, compras y tesorería. Laravel y PostgreSQL, con servicios de dominio para coordinar existencias y movimientos de dinero.',
+    tags: ['Laravel', 'PostgreSQL', 'Filament', 'Livewire'],
+    source: 'https://github.com/KevinRPR/portfolio-kevin-2.0/blob/main/docs/sumeki.md',
+    sourceLabel: 'Ver caso de estudio'
   },
   {
-    title: 'Sistema tributario municipal',
+    title: 'Vecinus',
     description:
-      'Solución para declaraciones, pagos, validaciones y trazabilidad de procesos fiscales.',
-    tags: ['ERP', 'Backoffice', 'Reporting']
+      'Aplicación de gestión de condominios en desarrollo, con interfaces en Flutter y web.',
+    tags: ['Flutter', 'Web', 'Condominios']
   },
   {
-    title: 'Sitios web corporativos y landing pages',
+    title: 'Plotwist',
     description:
-      'Diseño y desarrollo de presencia digital orientada a conversión, posicionamiento y confianza.',
-    tags: ['UX/UI', 'Branding', 'Frontend']
+      'Explorador de libros con búsqueda, categorías y páginas de detalle. Integra Google Books en una interfaz React.',
+    tags: ['React', 'JavaScript', 'Google Books API'],
+    source: 'https://github.com/KevinRPR/Plotwist'
   }
 ];
 
 export const services = [
-  'Desarrollo full stack',
-  'Arquitectura y mejora de sistemas',
-  'Consultoría tecnológica',
-  'Integración de bases de datos y procesos',
-  'Optimización y mantenimiento web'
+  'Desarrollo de aplicaciones web',
+  'Sistemas administrativos y comerciales',
+  'Integración de bases de datos y APIs',
+  'Mantenimiento y mejora de aplicaciones'
 ];

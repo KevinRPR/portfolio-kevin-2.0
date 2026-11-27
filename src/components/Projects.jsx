@@ -6,7 +6,7 @@ export default function Projects() {
     <section id="proyectos" className="section">
       <div className="container">
         <p className="eyebrow">Proyectos</p>
-        <h2>Base lista para destacar tus casos de trabajo</h2>
+        <h2>Proyectos y aplicaciones en desarrollo</h2>
         <div className="cards-grid">
           {projects.map((project, index) => (
             <motion.article
@@ -26,6 +26,9 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+              {project.source && (
+                <a href={project.source} target="_blank" rel="noreferrer">{project.sourceLabel || 'Ver código'}</a>
+              )}
             </motion.article>
           ))}
         </div>

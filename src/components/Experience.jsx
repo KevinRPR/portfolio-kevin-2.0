@@ -6,7 +6,7 @@ export default function Experience() {
     <section className="section section--alt">
       <div className="container">
         <p className="eyebrow">Servicios</p>
-        <h2>Cómo puedes presentarte ante clientes y reclutadores</h2>
+        <h2>Áreas en las que trabajo</h2>
         <div className="cards-grid cards-grid--compact">
           {services.map((service, index) => (
             <motion.div

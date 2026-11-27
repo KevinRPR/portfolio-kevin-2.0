@@ -11,7 +11,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
         >
           <p className="eyebrow">Sobre mí</p>
-          <h2>Construyo sistemas útiles, escalables y orientados al negocio.</h2>
+          <h2>Aplicaciones que conectan los procesos de un negocio.</h2>
         </motion.div>
         <motion.div
           className="card"
@@ -21,12 +21,12 @@ export default function About() {
           transition={{ duration: 0.6, delay: 0.1 }}
         >
           <p>
-            Este portafolio está preparado para mostrar tu experiencia en desarrollo full stack,
-            consultoría tecnológica, bases de datos, automatización y arquitectura de software.
+            Trabajo en aplicaciones que reúnen operaciones comerciales, datos e interfaces web.
+            En Sumeki desarrollo flujos de ventas, inventario y tesorería con Laravel y PostgreSQL.
           </p>
           <p>
-            Reemplaza estos textos por tu historia, tus logros, sectores en los que has trabajado
-            y el tipo de proyectos que quieres atraer.
+            Me interesa que los datos sigan siendo consistentes cuando una operación se repite,
+            cambia un precio o se revierte un movimiento. También desarrollo interfaces con React y Flutter.
           </p>
         </motion.div>
       </div>
